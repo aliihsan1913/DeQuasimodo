@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/Logo.png" width="220" alt="DeQuasimodo Logo">
+  <img src="Images/Logo.png" width="220" alt="DeQuasimodo Logo">
 </p>
 
 <h1 align="center">DeQuasimodo</h1>
@@ -73,7 +73,7 @@ The system uses the `TinyWireM` library for I2C communication because the ATtiny
 
 ## Circuit Schematic
 
-![Circuit Schematic](images/01_circuit_schematic.png)
+![Circuit Schematic](Images/01_circuit_schematic.png)
 
 ---
 
@@ -87,7 +87,7 @@ Raw inclination data was collected and tested on a breadboard prototype while ev
 
 To fit within the limited resources of the ATtiny85, computationally expensive filtering methods such as Kalman filtering were intentionally avoided in favor of a practical time-based validation algorithm.
 
-![Breadboard Test](images/02_i2c_breadboard_test.jpg)
+![Breadboard Test](Images/02_i2c_breadboard_test.jpg)
 
 ---
 
@@ -95,7 +95,7 @@ To fit within the limited resources of the ATtiny85, computationally expensive f
 
 The firmware is uploaded directly to the ATtiny85 using an Arduino Nano configured as an In-System Programmer (ISP).
 
-![Arduino as ISP](images/03_arduino_as_isp.jpg)
+![Arduino as ISP](Images/03_arduino_as_isp.jpg)
 
 ---
 
@@ -110,7 +110,7 @@ A physical prototype was assembled to validate:
 
 This stage demonstrated that the design could be successfully miniaturized into a wearable form factor.
 
-![Form Factor Mock-up](images/04_form_factor_mockup.jpg)
+![Form Factor Mock-up](Images/04_form_factor_mockup.jpg)
 
 ---
 
